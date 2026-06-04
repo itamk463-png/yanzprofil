@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YanzlMyDev | Xray Death</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+
+    body{
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      overflow: hidden;
+      color: white;
+      text-align: center;
+      background: #0a0a0a;
+    }
+
+    /* 🖼️ BACKGROUND: GAMBAR KODE HITAM */
+    body::before{
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url("1000244692.png") center/cover no-repeat;
+      filter: blur(3px) brightness(0.25);
+      z-index: -2;
+    }
+
+    /* Overlay Efek Hijau */
+    body::after{
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 255, 128, 0.07);
+      z-index: -1;
+    }
+
+    .container{
+      backdrop-filter: blur(10px);
+      background: rgba(0, 0, 0, 0.4);
+      padding: 40px 30px;
+      border-radius: 25px;
+      width: 90%;
+      max-width: 380px;
+      box-shadow: 0 0 35px rgba(0, 255, 128, 0.3), inset 0 0 15px rgba(0,255,128,0.08);
+      animation: fade 1.2s ease;
+      border: 1px solid rgba(0, 255, 128, 0.2);
+    }
+
+    /* 🟢 FOTO PROFIL: GAMBAR HIJAU KARAKTER */
+    .profile{
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid #00ff80;
+      object-fit: cover;
+      margin-bottom: 18px;
+      box-shadow: 0 0 30px #00ff80;
+      transition: all 0.4s ease;
+    }
+    .profile:hover {
+      transform: scale(1.1) rotate(8deg);
+      box-shadow: 0 0 40px #00ff80, 0 0 60px rgba(0,255,128,0.5);
+    }
+
+    h1{
+      font-size: 30px;
+      margin-bottom: 8px;
+      color: #00ff80;
+      text-shadow: 0 0 15px #00ff80;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+
+    p{
+      margin-bottom: 28px;
+      color: #b0ffd6;
+      font-size: 16px;
+      opacity: 0.9;
+      font-style: italic;
+    }
+
+    .btn{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      padding: 15px;
+      margin: 12px 0;
+      border: none;
+      border-radius: 18px;
+      background: rgba(0, 255, 128, 0.1);
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 600;
+      transition: all 0.35s ease;
+      border: 1px solid rgba(0, 255, 128, 0.5);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn i {
+      font-size: 22px;
+      color: #00ff80;
+    }
+
+    .btn:hover{
+      background: #00ff80;
+      color: #000;
+      transform: translateY(-4px);
+      box-shadow: 0 0 25px #00ff80;
+      border-color: #00ff80;
+    }
+    .btn:hover i {
+      color: #000;
+    }
+
+    @keyframes fade{
+      from{
+        opacity: 0;
+        transform: translateY(30px) scale(0.9);
+      }
+      to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .footer-text {
+      margin-top: 22px;
+      font-size: 12px;
+      color: #66ffbb;
+      opacity: 0.5;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- 🟢 FOTO PROFIL KARAKTER HIJAU -->
+    <img src="1000245528.jpg" class="profile" alt="Xray Death">
+
+    <h1>YANZU || CRASH</h1>
+    <p>Xray Death • Official Dev</p>
+
+    <!-- TOMBOL SOSMED -->
+    <a href="https://tiktok.com/@Yanz" class="btn">
+      <i class="fab fa-tiktok"></i>
+      <span>TikTok</span>
+    </a>
+
+    <a href="https://instagram.com/abg_awak20" class="btn">
+      <i class="fab fa-instagram"></i>
+      <span>Instagram</span>
+    </a>
+
+    <a href="https://whatsapp.com/channel/0029Vb7tDzrFcovxOyZmUh2x" class="btn">
+      <i class="fab fa-whatsapp"></i>
+      <span>WhatsApp Channel</span>
+    </a>
+
+    <div class="footer-text">
+      © 2026 YanzlMyDev • All Rights Reserved
+    </div>
+
+  </div>
+
+</body>
+</html>
